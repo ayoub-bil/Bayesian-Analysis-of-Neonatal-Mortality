@@ -1,7 +1,7 @@
 # Bayesian Modeling of Neonatal Mortality
 *Interpretable risk factors in small clinical datasets*
 
-**Author:** Imose Iduozee
+**Author:** Bilqays Ayoub
 
 **Full project write-up:** [View PDF](project_writeup.pdf)
 
